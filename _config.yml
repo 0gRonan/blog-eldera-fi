@@ -1,0 +1,74 @@
+# ---------------------------------------------------------------
+# LAUNCH SWITCH: keep `false` until the first article is published.
+# false -> <meta robots noindex,nofollow> everywhere + robots.txt Disallow: /
+# true  -> indexable, robots.txt allows crawling and points to sitemap.xml
+# ---------------------------------------------------------------
+launched: true
+
+title: Blogi ikäihmisten turvallisuudesta ja arjesta
+site_name: Eldera
+description: Artikkeleita ikääntyvien vanhempien turvallisuudesta, arjesta ja siitä, miten läheiset voivat huomata muutokset ajoissa. Ilman kameroita.
+lang: fi
+locale: fi_FI
+theme_color: '#1A3A5C'
+url: https://blog.eldera.fi
+baseurl: ''
+blog_home: /
+main_site: https://eldera.fi
+contact_url: https://eldera.fi/tilaa
+privacy_url: https://eldera.fi/tietosuoja
+legal_url: https://eldera.fi/yritystiedot
+terms_url: https://eldera.fi/ehdot
+legal_entity: 0g Baltics SIA
+legal_lines:
+- Eldera.fi – 0g Baltics SIA
+- Elizabetes iela 31-8, LV-1010 Rīga, Latvia
+- Rekisterinumero 40203219589
+- ALV-tunnus LV40203219589
+contact_email: info@0gbaltics.com
+contact_phone: ''
+facebook_url: https://www.facebook.com/eldera.suomi
+og_image: /assets/img/og-default.png
+nav:
+- label: Eldera Go
+  url: https://eldera.fi/turvaranneke
+- label: Eldera Home
+  url: https://eldera.fi/kotiseuranta-ilman-kameraa
+- label: Hinnat
+  url: https://eldera.fi/hinnat
+- label: UKK
+  url: https://eldera.fi/ukk
+t:
+  blog: Blogi
+  home: Etusivu
+  nav_label: Navigaatio
+  breadcrumbs: Murupolku
+  skip: Siirry sisältöön
+  back_to_blog: Blogiin
+  read_more: Lue lisää
+  empty_title: Pian
+  empty_text: Täällä julkaistaan pian artikkeleita ikäihmisten turvallisuudesta ja arjesta kotona.
+  cta_title: Haluatko tietää lisää Elderasta?
+  cta_text: Eldera hälyttää valitsemasi läheiset – se ei ole ympärivuorokautinen hälytyskeskus. Kerro, miten voimme auttaa.
+  cta_button: Tilaa
+  footer_tagline: Eldera.fi – 0g Baltics SIA
+  footer_links: Linkit
+  footer_operator: Palveluntarjoaja
+  privacy: Tietosuoja
+  legal: Yritystiedot
+  terms: Toimitus- ja sopimusehdot
+  copyright_owner: 0g Baltics SIA
+  copyright: Kaikki oikeudet pidätetään.
+  not_found: Sivua ei löytynyt.
+  follow_fb: Seuraa meitä Facebookissa
+  follow_fb_aria: Elderan Facebook-sivu (avautuu uudessa välilehdessä)
+permalink: /:title/
+timezone: Europe/Riga
+markdown: kramdown
+future: false
+exclude:
+- README.md
+- LICENSE
+- Gemfile
+- Gemfile.lock
+- node_modules
