@@ -5,8 +5,8 @@ description: "Mitä kaatumishälytin ikäihmiselle tekee ja mitä ei: se auttaa 
 date: 2026-11-29 09:15:00 +0200
 slug: kaatumisen-tunnistus-ikaihmiselle-mita-se-tekee-ja-mita-ei
 lang: fi
-image: /assets/img/posts/eldera-gimenes-lietotne-bridinajumi.webp
-image_alt: "Esimerkkinäkymä sovelluksen hälytyksistä, jossa näkyvät SOS-painikkeen painallus ja havaittu kaatuminen"
+image: /assets/img/posts/kaatumisen-tunnistus-ikaihmiselle-mita-se-tekee-ja-mita-ei.webp
+image_alt: "Eldera Go -painike ja esimerkkinäkymä sovelluksen hälytyksistä"
 alternates:
   - lang: fi
     url: https://blog.eldera.fi/kaatumisen-tunnistus-ikaihmiselle-mita-se-tekee-ja-mita-ei/
@@ -25,8 +25,6 @@ Moni läheinen toivoo etsiessään kaatumishälytintä ikäihmiselle laitetta, j
 Puettava laite, kuten [Eldera Go](https://eldera.fi/turvaranneke), voi tunnistaa mahdollisen kaatumisen ja lähettää hälytyksen, vaikka SOS-painiketta ei ole painettu. Hälytys menee valitsemillesi läheisille perheen sovellukseen. Sen jälkeen läheiset voivat yrittää tavoittaa ikäihmisen itse laitteen kautta ja, jos hän on kodin ulkopuolella, nähdä likimääräisen sijainnin.
 
 Tästä on hyötyä tilanteissa, joissa aika on tärkeää: ihminen on kaatunut, on sekava tai ei yletä painikkeeseen, ja läheiset saisivat tiedon vasta useiden tuntien kuluttua. Toiminto toimii taustalla – ikäihmisen ei tarvitse muistaa "kytkeä tunnistinta päälle". Hänen tulee pitää laite mukanaan ja huolehtia, että se on ladattu. Voit lukea myös [kaatumishälyttimestä lisää](https://eldera.fi/kaatumishalytin).
-
-![Eldera Go -painike kaatumisen tunnistuksella ranteessa](/assets/img/posts/eldera-go-drosibas-poga-senioriem-rokasspradze.webp)
 
 ## Mitä se ei pysty tekemään
 

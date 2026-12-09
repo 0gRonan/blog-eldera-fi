@@ -5,7 +5,7 @@ description: "Miten valita turvapainike ikäihmiselle, kun vanhemmat asuvat yksi
 date: 2026-11-29 09:00:00 +0200
 slug: turvapainike-vanhemmille-miten-valita
 lang: fi
-image: /assets/img/posts/eldera-go-drosibas-poga-senioriem-rokasspradze.webp
+image: /assets/img/posts/turvapainike-vanhemmille-miten-valita.webp
 image_alt: "Eldera Go -turvapainike ranteessa"
 alternates:
   - lang: fi

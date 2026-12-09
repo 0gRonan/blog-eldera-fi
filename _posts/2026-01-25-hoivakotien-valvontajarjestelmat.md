@@ -5,7 +5,7 @@ description: "Opas hoivayksiköille valvontajärjestelmien käyttöönottoon. Mi
 date: 2026-01-25 09:00:00 +0200
 slug: hoivakotien-valvontajarjestelmat
 lang: fi
-image: /assets/img/posts/senioru-aprupes-uzraudzibas-sistemas.webp
+image: /assets/img/posts/hoivakotien-valvontajarjestelmat.webp
 image_alt: "Iäkkäitä asukkaita ja hoitaja yhteisessä oleskelutilassa"
 alternates:
   - lang: fi

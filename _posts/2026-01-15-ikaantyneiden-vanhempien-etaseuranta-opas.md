@@ -5,7 +5,7 @@ description: "Kattava opas siitä, miten voit varmistaa vanhempiesi turvallisuud
 date: 2026-01-15 09:00:00 +0200
 slug: ikaantyneiden-vanhempien-etaseuranta-opas
 lang: fi
-image: /assets/img/posts/attalinata-senioru-uzraudziba.webp
+image: /assets/img/posts/ikaantyneiden-vanhempien-etaseuranta-opas.webp
 image_alt: "Iäkäs nainen istuu sohvalla ja katsoo ulos ikkunasta"
 alternates:
   - lang: fi
