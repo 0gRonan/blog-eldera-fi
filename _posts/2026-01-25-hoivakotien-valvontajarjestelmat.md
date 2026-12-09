@@ -13,7 +13,7 @@ alternates:
   - lang: et
     url: https://blog.eldera.ee/hooldekodude-jalgimissusteemid/
   - lang: ru
-    url: https://blog.eldera.ee/ru/sistemy-nablyudeniya-v-domah-uhoda/
+    url: https://blog.eldera.ee/ru/hooldekodude-jalgimissusteemid/
   - lang: lv
     url: https://blog.eldera.lv/senioru-aprupes-uzraudzibas-sistemas/
 ---

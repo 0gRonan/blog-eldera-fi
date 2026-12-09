@@ -13,7 +13,7 @@ alternates:
   - lang: et
     url: https://blog.eldera.ee/hairenupp-vanematele-kuidas-valida/
   - lang: ru
-    url: https://blog.eldera.ee/ru/knopka-sos-dlya-roditelej-kak-vybrat/
+    url: https://blog.eldera.ee/ru/hairenupp-vanematele-kuidas-valida/
   - lang: lv
     url: https://blog.eldera.lv/drosibas-poga-vecakiem-ka-izveleties/
 ---

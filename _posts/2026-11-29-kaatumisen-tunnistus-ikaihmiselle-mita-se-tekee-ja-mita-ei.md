@@ -13,7 +13,7 @@ alternates:
   - lang: et
     url: https://blog.eldera.ee/kukkumise-tuvastus-eakale-mida-see-teeb-ja-mida-mitte/
   - lang: ru
-    url: https://blog.eldera.ee/ru/opredelenie-padeniya-u-pozhilyh-chto-delaet-i-chego-ne-delaet/
+    url: https://blog.eldera.ee/ru/kukkumise-tuvastus-eakale-mida-see-teeb-ja-mida-mitte/
   - lang: lv
     url: https://blog.eldera.lv/kritiena-noteiksana-senioriem-ko-ta-dara-un-ko-ne/
 ---

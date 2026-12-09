@@ -13,7 +13,7 @@ alternates:
   - lang: et
     url: https://blog.eldera.ee/eakate-vanemate-kaugjalgimine-juhend/
   - lang: ru
-    url: https://blog.eldera.ee/ru/distantsionnyj-prismotr-za-pozhilymi-roditelyami-rukovodstvo/
+    url: https://blog.eldera.ee/ru/eakate-vanemate-kaugjalgimine-juhend/
   - lang: lv
     url: https://blog.eldera.lv/attalinata-senioru-uzraudziba/
 ---
